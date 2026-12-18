@@ -1,0 +1,5 @@
+venv/
+qdrant_storage/
+embeddings_cache.pkl
+__pycache__/
+.pytest_cache/
